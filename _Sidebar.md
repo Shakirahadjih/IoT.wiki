@@ -1,6 +1,6 @@
 ## Theorie
 
-* [Conceptual model, Value Proposition & Interusability]()
+* [Conceptual model, Value Proposition & Interusability](https://github.com/Shakirahadjih/IoT/wiki/Conceptual-model,-Value-Proposition-&-Interusability)
 
 ## Concept 
 
