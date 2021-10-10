@@ -9,4 +9,4 @@
 ## Tech
 
 * [Todo 1]()
-* [Todo 2]()
+* [Todo 2 - Colorpicker](https://github.com/Shakirahadjih/IoT/wiki/LEDstrip-kleur-instellen-via-Adafruit-IO)
