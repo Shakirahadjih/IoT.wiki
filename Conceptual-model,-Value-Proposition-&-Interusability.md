@@ -23,6 +23,11 @@ Track de data rondom je platform. Wat zijn de meest waardevolle exports? Waar ga
 ### Composition
 _(n.) How functionality is organized and distributed across tools in a system._
 
+✅ **Consolidate functionality** <br>
+Question whether the same feature (e.g. plotting properties on maps) should exist in multiple tools in the same system. Our product teams sometimes justify duplicative functionality by arguing that they’re targeting a different user group from the existing tool(s). Maybe that’s clear in the system design, but as the survey shows, it’s often not obvious to users.
+
+✅ **Design platforms to match existing mental models** <br>
+When deciding how to distribute functionality across multiple tools in a system, ask your users first! Take into account the context in which each tool will be used (workflows), and what users expect each to do (mental models). If the system design more closely matches those mental models, your users will be better able to navigate the system on their own.
 
 ## [Thingscon: Claire Rowland (Independent UX Designer)](https://vimeo.com/148253897) 
 
