@@ -46,18 +46,13 @@ Create een Block
 
 ## Stap 5: Code uploaden en debuggen
 
-In Arduino: File > Examples > Adafruit IO Arduino > Adafruitio_14_neopixel
-Pas: #define PIXEL_PIN 5 aan naar #define PIXEL_PIN D5
-In tab ‘config.h’: voor het wifi netwerk en wachtwoord in 
-NodeMCU werkt niet op 5Ghz WiFi, 
-Gebruik liefst de hotspot van je telefoon, dit gebruikt < 0.1 Mb data per uur, dus niet bang zijn
-In tab ‘config.h’: plak je Adafruit IO username en Key in:
- #define IO_USERNAME "your_username"
-#define IO_KEY "your_key"
-Als alles gelukt is zie je in de serial monitor dat je verbonden bent
-Verander nu in Adafruit IO de kleur, dat zie je terug in de Serial monitor
-Is je ledstrip ook goed aangesloten, dan kun je met de colorpicker de LED kleur aanpassen. Je hebt dus zelf een Philips (Signify) HUE gemaakt!
-
+In Arduino: File > Examples > Adafruit IO Arduino > Adafruitio_14_neopixel <br>
+Pas: #define PIXEL_PIN 5 aan naar #define PIXEL_PIN D5 <br>
+In tab ‘config.h’: voor het wifi netwerk en wachtwoord in <br>
+In tab ‘config.h’: plak je Adafruit IO username en Key in: <br>
+ #define IO_USERNAME "your_username" <br>
+#define IO_KEY "your_key" <br>
+Als alles gelukt is zie je in de serial monitor dat je verbonden bent. Verander nu in Adafruit IO de kleur, dat zie je terug in de Serial monitor. Is je ledstrip ook goed aangesloten, dan kun je met de colorpicker de LED kleur aanpassen. 
 
 Hier kwam ik als allereerst dus de foutmelding tegen zoals beschreven in stap 2. Gelukkig was deze makkelijk op te lossen.
 
