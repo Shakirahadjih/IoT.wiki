@@ -53,4 +53,11 @@ Words, data, and actions that are different should be understood to be different
 
 Het gaat om de goede werking van gehele systemen, niet de features individueel.
 
+**Conceptual model:** How should users think about the system?
+**Interusability**: Interactions spanning multiple devices with different capabilities. 
+
+> Value Proposition - What does it do? -->
+Conceptual model - How does it work? -->
+Interaction model - How do I use it?
+
 ### Overige bronnen:
