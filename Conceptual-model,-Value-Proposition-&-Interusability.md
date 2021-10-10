@@ -51,13 +51,31 @@ Words, data, and actions that are different should be understood to be different
 
 ## [Thingscon: Claire Rowland (Independent UX Designer)](https://vimeo.com/148253897)
 
+### Conceptual model
+_How should users think about the system?_
+
 Het gaat om de goede werking van gehele systemen, niet de features individueel.
 
-**Conceptual model:** How should users think about the system?
-**Interusability**: Interactions spanning multiple devices with different capabilities. 
+> Value Proposition; What does it do? -->
+Conceptual model; How does it work? -->
+Interaction model; How do I use it?
 
-> Value Proposition - What does it do? -->
-Conceptual model - How does it work? -->
-Interaction model - How do I use it?
+Connectivity is not 100% reliable. Internet connectie kan wegvallen. Denk hier over na. Gebruikers moeten willen begrijpen hoe een product een connectie maakt. Dit kan op twee manieren:
+* Help de gebruiker te begrijpen hoe de system models werken.
+* Simplify the conceptual model, doe alsof het niet complex is. What the user needs to know.
 
-### Overige bronnen:
+### Interusability
+_Interactions spanning multiple devices with different capabilities. Creating a coherent system UX_
+
+_Consistentie_ <br>
+Be true to the device. <br>
+Interaction architecture moet niet hetzelfde zijn.
+
+_Continuity_ <br>
+Gaat over het handelen van fouten (in netwerk). Design voor een late reactie, cross-devices reageren niet altijd meteen. Zorg dat de gebruiker de werking niet in twijfel trekt:
+* **White Lie:** Confirm action, backpedal if something goes wrong.
+* **Be transparant:** 
+      - Acknowledge action, show that it is in progress;
+      - Confirm state change only once it;s done.
+
+
