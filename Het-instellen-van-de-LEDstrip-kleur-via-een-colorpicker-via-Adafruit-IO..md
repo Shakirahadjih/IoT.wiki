@@ -36,11 +36,11 @@ Om gebruik te kunnen maken van Adafruit IO, moeten we eerst een account en een d
 Hier liep ik nergens tegenaan. Het is simpelweg een account aanmaken op [https://io.adafruit.com/ ](https://io.adafruit.com/ ) en vervolgens in je account je key en username te zoeken om deze later te gebruiken in je code.
 
 ## Stap 4: Adafruit IO Feed en Colorpicker aanmaken
-In adafruit IO
-Maak je eerst dashboard aan
-Daarna maak je Block aan, kies hier Colorpicker
-Create de feed name: color
-Create een Block
+In adafruit IO <br>
+Maak je eerst dashboard aan <br>
+Daarna maak je Block aan, kies hier Colorpicker <br>
+Create de feed name: color <br>
+Create een Block <br>
 
 ![Adafruit Block](https://github.com/Shakirahadjih/IoT/blob/main/styles/images/Adafruit.png)
 
