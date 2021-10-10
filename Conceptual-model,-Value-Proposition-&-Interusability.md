@@ -1,6 +1,4 @@
-Composition <br>
-Consistentie <br>
-Continuity <br>
+Keywords: Composition, Consistentie, Continuity, Data, User Experience
 
 ## [Designing for interusability](https://uxdesign.cc/designing-for-interusability-9e22d74bf540) 
 
