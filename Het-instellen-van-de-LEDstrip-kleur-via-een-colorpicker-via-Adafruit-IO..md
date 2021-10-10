@@ -15,7 +15,7 @@ Eerste pin **5v** naar **3v3** <br>
 Tweede pin **Din** naar **D5** <br>
 Derde pin **GND** naar **GND** <br>
 
-![Image of schematic]()
+![Image of schematic](https://github.com/Shakirahadjih/IoT/blob/main/styles/images/Hardware%20requirements.HEIC)
 
 ## Step 2: Installeer de Arduino IO libraries
 
@@ -41,6 +41,8 @@ Maak je eerst dashboard aan
 Daarna maak je Block aan, kies hier Colorpicker
 Create de feed name: color
 Create een Block
+
+![Adafruit Block](https://github.com/Shakirahadjih/IoT/blob/main/styles/images/Adafruit.png)
 
 ## Stap 5: Code uploaden en debuggen
 
