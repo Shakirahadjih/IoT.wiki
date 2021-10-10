@@ -38,6 +38,7 @@ If you’ve worked within or managed a design system, you’ll know that a top-d
 
 ✅ **Build consistency from the ground up** <br>
 Users should be able to transfer their knowledge about the system from one tool to others. If your tools don’t share an information architecture or have fundamentally different data models, consistent primary button styles won’t help your users. Prioritize consistent system-wide patterns like universal navigation, authentication, and search.
+
 ✅ **Consistent terminology** <br>
 From the IoT chapter we learn:
 Where visual elements also convey meaning it is vital that they are used in the same way.
