@@ -15,7 +15,7 @@ Eerste pin **5v** naar **3v3** <br>
 Tweede pin **Din** naar **D5** <br>
 Derde pin **GND** naar **GND** <br>
 
-![Image of schematic](https://github.com/Shakirahadjih/IoT/blob/main/styles/images/Hardware%20requirements.HEIC)
+![Image of schematic](https://github.com/Shakirahadjih/IoT/blob/main/styles/images/Hardware%20requirements.png)
 
 ## Step 2: Installeer de Arduino IO libraries
 
