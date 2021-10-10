@@ -1,4 +1,4 @@
-Last updated 9 October 2021 <br>
+IoT - Tech ToDo 2 - ma 11 okt <br>
 M.b.v. [Adafruit IO v3](https://docs.google.com/document/d/14jhaxaJUhuu0p6_u_oNj8_50Y6PAmtrvcePtKc0HDGs/edit) 
 
 ## Introduction
