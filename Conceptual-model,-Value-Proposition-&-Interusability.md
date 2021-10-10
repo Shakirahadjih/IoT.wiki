@@ -74,8 +74,8 @@ Interaction architecture moet niet hetzelfde zijn.
 _Continuity_ <br>
 Gaat over het handelen van fouten (in netwerk). Design voor een late reactie, cross-devices reageren niet altijd meteen. Zorg dat de gebruiker de werking niet in twijfel trekt:
 * **White Lie:** Confirm action, backpedal if something goes wrong.
-* **Be transparant:** 
-      - Acknowledge action, show that it is in progress;
+* **Be transparant:**  <br>
+      - Acknowledge action, show that it is in progress; <br>
       - Confirm state change only once it;s done.
 
 
