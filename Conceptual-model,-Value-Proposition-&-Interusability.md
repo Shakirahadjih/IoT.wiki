@@ -1,7 +1,6 @@
-Conceptual model, Value proposition en met name interusability:
-Composition
-Consistentie
-Continuity 
+Composition <br>
+Consistentie <br>
+Continuity <br>
 
 ## [Designing for interusability](https://uxdesign.cc/designing-for-interusability-9e22d74bf540) 
 
