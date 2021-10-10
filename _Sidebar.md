@@ -4,7 +4,7 @@
 
 ## Concept 
 
-* [UX]()
+* [UX](https://github.com/Shakirahadjih/IoT/wiki/UX)
 
 ## Tech
 
