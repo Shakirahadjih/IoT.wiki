@@ -78,4 +78,7 @@ Gaat over het handelen van fouten (in netwerk). Design voor een late reactie, cr
       - Acknowledge action, show that it is in progress; <br>
       - Confirm state change only once it;s done.
 
+Intermittency 
 
+"As you make the user interaction simpler you make things more complicated for the designer or engineer" <br>
+Larry Tesler
