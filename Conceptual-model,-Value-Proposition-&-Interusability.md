@@ -1,4 +1,5 @@
 Keywords: Composition, Consistentie, Continuity, Data, User Experience
+_If you remember nothing else, remember the 3 Cs of Interusability: Continuity, Composition, and Consistency._
 
 ## [Designing for interusability](https://uxdesign.cc/designing-for-interusability-9e22d74bf540) 
 
@@ -28,6 +29,23 @@ Question whether the same feature (e.g. plotting properties on maps) should exis
 
 ✅ **Design platforms to match existing mental models** <br>
 When deciding how to distribute functionality across multiple tools in a system, ask your users first! Take into account the context in which each tool will be used (workflows), and what users expect each to do (mental models). If the system design more closely matches those mental models, your users will be better able to navigate the system on their own.
+
+### (Appropriate) Consistency
+(n.) The extent to which different parts of a system adhere to the same rules
+
+Of these three interusability heuristics, consistency is the most well publicized. In theory, consistency is a no-brainer — of course there should be rules to govern interface designs — without them it would be a mess! In practice, however, it’s tricky to know how strictly components and tools need to adhere to the rules. How do you evaluate if it’s ok to deviate from a standard?
+If you’ve worked within or managed a design system, you’ll know that a top-down mandate to comply with the system rules leads to chaos just the same as no rules at all. It’s difficult to police every interface element. If consistency is a tool to help your users learn how to use a new tool, prioritize semantic consistency even over brand consistency.
+✅ Build consistency from the ground up
+Users should be able to transfer their knowledge about the system from one tool to others. If your tools don’t share an information architecture or have fundamentally different data models, consistent primary button styles won’t help your users. Prioritize consistent system-wide patterns like universal navigation, authentication, and search.
+✅ Consistent terminology
+From the IoT chapter we learn:
+Where visual elements also convey meaning it is vital that they are used in the same way.
+Most people will never notice if you use slightly different geometric sans serif fonts across all your system tools. What will trip them up is if you use a big exclamation point❗for error messages in one tool and for warning messages in another. Or if you have different UI controls to perform the same actions. Consider building guidelines for microcopy and micro-interactions right into your design system.
+As per usual, Claire Rowland says it best:
+Words, data, and actions that are the same across tools should be understood to be the same.
+Words, data, and actions that are different should be understood to be different.
+
+![Interusability](https://miro.medium.com/max/7680/1*dgR4NzdRbwCW5lNqkKi3dw.png)
 
 ## [Thingscon: Claire Rowland (Independent UX Designer)](https://vimeo.com/148253897) 
 
