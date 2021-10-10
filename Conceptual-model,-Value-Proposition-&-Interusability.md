@@ -7,6 +7,10 @@ Continuity
 
 ![Platform Experience test](https://miro.medium.com/max/2000/1*tYPbdu8WghnOjNaBRjyHOA.png)
 
+Gezamenlijk kunnen drie concepten je platform experience verbeter: continuity, composition, en (gepaste) consistency.
+
+### Continuity
+
 ## [Thingscon: Claire Rowland (Independent UX Designer)](https://vimeo.com/148253897) 
 
 ### Overige bronnen:
