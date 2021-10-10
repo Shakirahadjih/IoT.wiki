@@ -28,7 +28,7 @@ _(n.) How functionality is organized and distributed across tools in a system._
 Vraag je af of een zelfgelijke feature moet bestaan in meerdere tools in hetzelfde systeem. Voor velen gebruikers kan dat onduidelijk zijn. 
 
 ✅ **Design platforms to match existing mental models** <br>
-When deciding how to distribute functionality across multiple tools in a system, ask your users first! Take into account the context in which each tool will be used (workflows), and what users expect each to do (mental models). If the system design more closely matches those mental models, your users will be better able to navigate the system on their own.
+When deciding how to distribute functionality across multiple tools in a system, ask your users first! Take into account the context in which each tool will be used (_**workflows**_), and what users expect each to do (_**mental models**_). If the system design more closely matches those mental models, your users will be better able to navigate the system on their own.
 
 ### (Appropriate) Consistency
 (n.) The extent to which different parts of a system adhere to the same rules
@@ -49,6 +49,8 @@ Words, data, and actions that are different should be understood to be different
 
 ![Interusability](https://miro.medium.com/max/7680/1*dgR4NzdRbwCW5lNqkKi3dw.png)
 
-## [Thingscon: Claire Rowland (Independent UX Designer)](https://vimeo.com/148253897) 
+## [Thingscon: Claire Rowland (Independent UX Designer)](https://vimeo.com/148253897)
+
+Het gaat om de goede werking van gehele systemen, niet de features individueel.
 
 ### Overige bronnen:
