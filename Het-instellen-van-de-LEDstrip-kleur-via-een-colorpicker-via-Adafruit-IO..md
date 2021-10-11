@@ -56,3 +56,6 @@ Als alles gelukt is zie je in de serial monitor dat je verbonden bent. Verander 
 
 Hier kwam ik als allereerst dus de foutmelding tegen zoals beschreven in stap 2. Gelukkig was deze makkelijk op te lossen. Nadat ik dit had opgelost ging alles meteen goed. Ik kon via Adafruit de kleur veranderen van mijn led lampje!
 
+**Error tijdens de les**
+Toen ik tijdens de les wilde laten zien dat het werkte, werkte het niet :). Ik kreeg geen foutmelding en zag niks in de serial monitor. Uiteindelijk bleek dit te komen door de wifi verbinding. Ik was verbonden met mijn eigen hutspot, maar zodra ik met iemand anders zijn hutspot verbond deed die het wel.
+
