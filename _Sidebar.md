@@ -10,3 +10,6 @@
 
 * [Todo 1]()
 * [Adafruit - Colorpicker](https://github.com/Shakirahadjih/IoT/wiki/Het-instellen-van-de-LEDstrip-kleur-via-een-colorpicker-via-Adafruit-IO.)
+* [Telegram](https://github.com/Shakirahadjih/IoT/wiki/Telegram)
+
+
