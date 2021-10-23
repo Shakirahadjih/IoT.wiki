@@ -5,6 +5,7 @@
 ## Concept 
 
 * [UX](https://github.com/Shakirahadjih/IoT/wiki/UX)
+* [Storyboard](https://github.com/Shakirahadjih/IoT/wiki/Storyboard)
 
 ## Tech
 
