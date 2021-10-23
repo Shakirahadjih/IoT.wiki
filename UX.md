@@ -5,9 +5,13 @@ The application uses data from wind guru and windy to make a prediction. It then
 
 If you would like you can adjust your setting to your level of surf! 
 
-## Value Proposition 
+## Value Proposition   
+Blocking out time slots in your agenda when the surf is good.
 
-## Value Proposition 
+## Conceptual model
+With data from different API'S, the system will block out time slots in your agenda for you to surf.
+
+It can even let other people know you are surfing. For instance, when someone tries to call you or send you a message, the system will answer with a message that you are surfing until a certain time and will be available afterwards.
 
 ## Composition 
 
