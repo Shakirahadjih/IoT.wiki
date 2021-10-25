@@ -70,3 +70,9 @@ For me when I type /start, I got the same /start message as in the beginning. Th
 When I opened the Serial Monitor in Arduino I saw no mistakes and it showed me it was connected to the wifi.
 
 en toen gaf ik op.
+
+## Feedback
+_- Bo Smit_
+
+- Gebruik meer plaatjes
+- Soms kan het wat uitgebreider, zorg dat ik er echt vloeiend en duidelijk door heen kan lezen. 
