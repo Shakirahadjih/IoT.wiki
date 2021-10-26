@@ -1,7 +1,8 @@
-# Zero Plans Agenda
+# Motivation Mouse
 
 With this application good surf days will be blocked out in your agenda. This way you will never miss any of the good surf days in your life ever again.
-The application uses data from wind guru and windy to make a prediction. It then creates an activity in your agenda with the additional information about the surf predictions.
+A vibrating mouse will let you know you need to work harder, so you can also surf that day. It motivates you by showing the good predictions of the day.
+The application uses data from wind guru and windy to make a prediction. It then creates an activity in your agenda with the additional information about the surf predictions. When the mouse notices you have not been busy, it vibrates and motivates you by sending the predictions of the upcoming week/ day.
 
 If you would like you can adjust your setting to your level of surf! 
 
