@@ -2,6 +2,10 @@
 ![Storyboard 1](https://github.com/Shakirahadjih/IoT/blob/main/styles/images/Storyboard%201.png)
 Dit is Malan. Malan heeft geen motivatie meer om zijn school opdrachten af te ronden. Hij heeft morgenavond een belangrijke deadline. Het enige waar hij nog aan kan denken is zijn favoriete hobby: surfen!
 
+
+***
+
+
 ![Storyboard 2](https://github.com/Shakirahadjih/IoT/blob/main/styles/images/Storyboard%202.png)
 De condities voor morgenochtend zien er goed uit. Maar Malan moet ook zijn deadline redden. Als hij morgenochtend wilt surfen, moet hij nu geconcentreerd aan zijn deadline werken.
 
